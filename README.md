@@ -3,7 +3,7 @@
 **Desarrollador full stack** · Webs y apps con IA que ya usan clientes reales  
 📍 Sanlúcar de Barrameda (España) · Disponible en remoto o para cambiar de ciudad
 
-[Portfolio](https://alexsportfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/alejandro-rodriguez-mera-80683a338/) · [Email](mailto:alexrmera4@gmail.com) · [CV](https://alexsportfolio.vercel.app/cv/CV_AlejandroRodriguezMera.pdf)
+[alexrmera.com](https://www.alexrmera.com) · [LinkedIn](https://www.linkedin.com/in/alejandro-rodriguez-mera-80683a338/) · [Email](mailto:alexrmera4@gmail.com) · [CV](https://www.alexrmera.com/cv/CV_AlejandroRodriguezMera.pdf)
 
 ---
 
